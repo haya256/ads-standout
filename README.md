@@ -1,6 +1,6 @@
 # Ads Standout
 
-DuckDuckGo・X(Twitter) の広告を赤枠でハイライトし、「広告」バッジを表示するブラウザ拡張機能です。
+DuckDuckGo・X(Twitter) の広告を枠線でハイライトするブラウザ拡張機能です。
 
 ## 対応サイト
 
@@ -18,8 +18,9 @@ DuckDuckGo・X(Twitter) の広告を赤枠でハイライトし、「広告」�
 
 ## 動作
 
-- 広告要素に赤枠と薄赤の背景を付加
-- 「広告」バッジを表示
+- 広告要素を枠線で囲む
+  - DuckDuckGo: オレンジがかった赤の枠
+  - X (Twitter): グレーの枠
 - 動的に追加される広告にも対応（MutationObserver）
 
 ## ライセンス
